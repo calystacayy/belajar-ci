@@ -1,0 +1,593 @@
+SETUP DOCUMENTATION: TOKO ADMIN DASHBOARD
+CodeIgniter 4 - XAMPP Windows 11
+
+================================================================================
+TABLE OF CONTENTS
+================================================================================
+
+1. System Requirements
+2. XAMPP Installation & Configuration
+3. Project Setup
+4. Database Configuration
+5. Running the Application
+6. Login & Authentication
+7. Features Overview
+8. Troubleshooting
+9. Replit Deployment
+
+================================================================================
+1. SYSTEM REQUIREMENTS
+================================================================================
+
+Hardware:
+- CPU: Intel Core i5 or equivalent
+- RAM: 4GB minimum, 8GB recommended
+- Storage: 2GB free space
+
+Software:
+- Windows 11 (64-bit recommended)
+- XAMPP 8.2+ with PHP 8.2+, Apache 2.4+, MySQL 8.0+
+- Git for Windows
+- Text Editor: VS Code or similar
+- Web Browser: Chrome, Firefox, Edge (latest version)
+
+================================================================================
+2. XAMPP INSTALLATION & CONFIGURATION
+================================================================================
+
+2.1 Download XAMPP
+
+Step 1: Visit https://www.apachefriends.org/download.html
+Step 2: Select "XAMPP for Windows" with PHP 8.2 or higher
+Step 3: Download the executable file (approximately 180MB)
+
+2.2 Install XAMPP
+
+Step 1: Run the downloaded installer (.exe file)
+Step 2: Select installation directory (default: C:\xampp)
+Step 3: Check these components:
+   - Apache Web Server
+   - MySQL Database
+   - PHP
+   - PHP Manager
+Step 4: Complete the installation
+Step 5: Launch XAMPP Control Panel
+
+2.3 Start Apache and MySQL
+
+In XAMPP Control Panel:
+- Click "Start" button for Apache
+- Click "Start" button for MySQL
+- Both should show green "Running" status
+
+2.4 Verify Installation
+
+Open browser and visit: http://localhost/
+Expected result: XAMPP landing page displays
+
+================================================================================
+3. PROJECT SETUP
+================================================================================
+
+3.1 Prepare Project Directory
+
+Step 1: Extract the Toko Admin Dashboard project
+Step 2: Place the entire folder in: C:\xampp\htdocs\ci4adminnice
+
+Expected path structure:
+C:\xampp\htdocs\ci4adminnice\
+├── app\
+├── public\
+├── vendor\
+├── writable\
+├── composer.json
+├── .env
+├── README.md
+└── spark
+
+3.2 Install PHP Dependencies
+
+Step 1: Open Command Prompt (Windows Key + R, type "cmd")
+Step 2: Navigate to project directory:
+   cd C:\xampp\htdocs\ci4adminnice
+
+Step 3: Install Composer dependencies:
+   composer install
+
+Expected time: 2-5 minutes
+Expected result: vendor/ folder created with all dependencies
+
+3.3 Configure Environment File
+
+Step 1: Open file: C:\xampp\htdocs\ci4adminnice\.env
+Step 2: Verify these settings:
+
+CI_ENVIRONMENT = development
+
+app.baseURL = 'http://localhost/ci4adminnice/public/'
+app.forceGlobalSecureRequests = false
+app.CSPEnabled = false
+
+database.default.hostname = localhost
+database.default.database = codeigniter4
+database.default.username = root
+database.default.password = 
+database.default.DBDriver = MySQLi
+
+Step 3: Save the file
+
+3.4 Set Folder Permissions
+
+The writable/ folder must have write permissions:
+
+Step 1: Right-click C:\xampp\htdocs\ci4adminnice\writable
+Step 2: Select Properties
+Step 3: Click Security tab
+Step 4: Click Edit button
+Step 5: Select "Users"
+Step 6: Check "Modify" and "Write"
+Step 7: Click Apply, then OK
+
+Expected result: Application can write logs and cache files
+
+================================================================================
+4. DATABASE CONFIGURATION
+================================================================================
+
+4.1 Create MySQL Database
+
+Step 1: Open phpMyAdmin
+   - Open browser
+   - Visit: http://localhost/phpmyadmin
+   - Login (usually no password required)
+
+Step 2: Create new database
+   - Click "New" button on left sidebar
+   - Database name: codeigniter4
+   - Collation: utf8mb4_unicode_ci
+   - Click "Create"
+
+Expected result: Empty database "codeigniter4" created
+
+4.2 Optional: Create Users Table
+
+If you plan to use database authentication instead of static auth:
+
+Step 1: In phpMyAdmin, select database "codeigniter4"
+Step 2: Click "SQL" tab at top
+Step 3: Paste this SQL:
+
+CREATE TABLE users (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    role VARCHAR(20) DEFAULT 'user',
+    email VARCHAR(100),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+
+Step 4: Click "Go" to execute
+Step 5: Insert sample user:
+
+INSERT INTO users (username, password, role, email) VALUES
+('calysta', MD5('calysta123'), 'admin', 'calysta@gmail.com');
+
+Expected result: Users table created with one sample user
+
+================================================================================
+5. RUNNING THE APPLICATION
+================================================================================
+
+5.1 Using Apache (Recommended)
+
+Step 1: Ensure Apache is running in XAMPP Control Panel
+Step 2: Open browser
+Step 3: Visit: http://localhost/ci4adminnice/public/login
+Step 4: You should see the login page
+
+5.2 Using CodeIgniter Development Server (Alternative)
+
+Step 1: Open Command Prompt
+Step 2: Navigate to project:
+   cd C:\xampp\htdocs\ci4adminnice
+
+Step 3: Start development server:
+   php spark serve
+
+Expected output:
+   CodeIgniter development server started
+   Listening on http://localhost:8080
+
+Step 4: Open browser
+Step 5: Visit: http://localhost:8080/login
+
+Note: Development server is slower than Apache. Use Apache for production-like testing.
+
+5.3 Stop the Application
+
+If using development server:
+- In Command Prompt: Press Ctrl + C
+
+To stop Apache:
+- In XAMPP Control Panel: Click "Stop" for Apache
+- In XAMPP Control Panel: Click "Stop" for MySQL
+
+================================================================================
+6. LOGIN & AUTHENTICATION
+================================================================================
+
+6.1 Default Credentials
+
+Username: calysta
+Password: calysta123
+
+6.2 Login Process
+
+Step 1: Visit http://localhost/ci4adminnice/public/login
+Step 2: Enter username: calysta
+Step 3: Enter password: calysta123
+Step 4: Click Login button
+Step 5: Redirects to dashboard on success
+
+Expected result: Dashboard displays with username "calysta (admin)" in header
+
+6.3 Session Information
+
+Session data stored for logged-in user:
+- username: april
+- role: admin
+- isLoggedIn: 1
+
+Session file location: C:\xampp\htdocs\ci4adminnice\writable\session\
+
+6.4 Logout
+
+Step 1: Click "Sign Out" link in header (top right)
+Step 2: Session destroyed
+Step 3: Redirected to login page
+
+Expected result: Can no longer access dashboard without logging in again
+
+================================================================================
+7. FEATURES OVERVIEW
+================================================================================
+
+7.1 Dashboard Pages
+
+Home Page (/)
+- Protected route (login required)
+- Displays dashboard overview
+- Accessible by all authenticated users
+
+Keranjang (/keranjang)
+- Shopping cart page
+- Protected route
+- Accessible by all authenticated users
+
+Produk (/produk)
+- Products management
+- Protected route
+- Accessible by admin role only
+- Other roles see "Access Denied" message
+
+Profile (/profile)
+- User profile page
+- Displays username from session
+- Displays role with colored badge (red for admin)
+- Displays email and login status
+- Protected route
+
+7.2 Route Protection
+
+All dashboard routes are protected by Auth filter:
+- Unauthenticated users redirected to /login
+- Session required to access any dashboard page
+- Static login is built-in (april/123)
+
+Filter file location: C:\xampp\htdocs\ci4adminnice\app\Filters\Auth.php
+
+7.3 User Interface
+
+Header Component:
+- Logo: "Toko"
+- Navigation with search bar
+- Notifications menu
+- Messages menu
+- Profile menu with logout option
+
+Sidebar Component:
+- Navigation menu with 4 items
+- Home (always visible)
+- Keranjang (always visible)
+- Produk (admin only)
+- Profile (always visible)
+- Active page highlighting
+
+Footer Component:
+- Copyright information
+- Branding "Toko"
+
+================================================================================
+8. TROUBLESHOOTING
+================================================================================
+
+8.1 Error: "Could not find ../bootstrap"
+
+Cause: Composer dependencies not installed
+
+Solution:
+Step 1: Open Command Prompt
+Step 2: cd C:\xampp\htdocs\ci4adminnice
+Step 3: composer install
+Step 4: Refresh browser page
+
+8.2 Error: "Base URL is not set correctly"
+
+Cause: .env file baseURL is incorrect
+
+Solution:
+Step 1: Edit .env file
+Step 2: Verify: app.baseURL = 'http://localhost/ci4adminnice/public/'
+Step 3: Save file
+Step 4: Clear browser cache (Ctrl + Shift + Delete)
+Step 5: Refresh page
+
+8.3 Error: "Cannot write to writable directory"
+
+Cause: Permission denied on writable folder
+
+Solution:
+Step 1: Right-click C:\xampp\htdocs\ci4adminnice\writable
+Step 2: Select Properties
+Step 3: Security tab
+Step 4: Edit permissions for Users group
+Step 5: Add "Modify" and "Write" permissions
+Step 6: Apply changes
+
+8.4 Error: "MySQL Connection Failed"
+
+Cause: MySQL not running or credentials incorrect
+
+Solution:
+Step 1: Check XAMPP Control Panel
+Step 2: Ensure MySQL shows "Running"
+Step 3: Verify .env database settings:
+   - hostname: localhost
+   - database: codeigniter4
+   - username: root
+   - password: (leave blank for default XAMPP)
+
+8.5 Error: "Port 8080 already in use"
+
+Cause: Another application using port 8080
+
+Solution:
+Step 1: Open Command Prompt as Administrator
+Step 2: netstat -ano | findstr :8080
+Step 3: Note the PID (Process ID)
+Step 4: taskkill /PID <PID> /F
+Step 5: Try php spark serve again
+
+8.6 Error: "Login fails but credentials are correct"
+
+Cause: Session not working or authentication logic issue
+
+Solution:
+Step 1: Clear browser cache
+Step 2: Delete session files:
+   C:\xampp\htdocs\ci4adminnice\writable\session\
+   (Delete all files inside, not the folder)
+Step 3: Try login again
+Step 4: Check C:\xampp\htdocs\ci4adminnice\writable\logs\ for errors
+
+8.7 Error: "Sidebar profile menu missing"
+
+Cause: View file not updated
+
+Solution:
+Step 1: Check file exists:
+   C:\xampp\htdocs\ci4adminnice\app\Views\partials\sidebar.php
+Step 2: Verify profile menu item is present
+Step 3: If missing, recreate from backup
+Step 4: Refresh browser
+
+================================================================================
+9. REPLIT DEPLOYMENT
+================================================================================
+
+9.1 Prepare for Deployment
+
+Step 1: Update .env for production:
+   CI_ENVIRONMENT = production
+   app.baseURL = '/'
+
+Step 2: Commit all changes to Git:
+   git add .
+   git commit -m "Production release"
+   git push origin main
+
+9.2 Create GitHub Repository
+
+Step 1: Go to https://github.com/new
+Step 2: Create repository "ci4-admin-dashboard"
+Step 3: Skip initializing with README
+Step 4: Create repository
+
+Step 5: In local Command Prompt:
+   cd C:\xampp\htdocs\ci4adminnice
+   git remote add origin https://github.com/YOUR_USERNAME/ci4-admin-dashboard.git
+   git branch -M main
+   git push -u origin main
+
+9.3 Deploy to Replit
+
+Step 1: Visit https://replit.com
+Step 2: Click "Create"
+Step 3: Select "Import from GitHub"
+Step 4: Enter repository URL:
+   https://github.com/YOUR_USERNAME/ci4-admin-dashboard
+
+Step 5: Click "Import"
+Step 6: Wait for Replit to setup (1-2 minutes)
+Step 7: Click "Run" button
+
+Expected result: Replit generates public URL
+
+9.4 Access Deployed Application
+
+Step 1: Replit provides URL like:
+   https://ci4-admin-dashboard-YOUR_USERNAME.repl.co
+
+Step 2: Visit: https://ci4-admin-dashboard-YOUR_USERNAME.repl.co/login
+Step 3: Login with: calysta / calysta123
+
+9.5 Share Demo
+
+Share this URL with anyone:
+   https://ci4-admin-dashboard-YOUR_USERNAME.repl.co/login
+
+Credentials:
+   Username: calysta
+   Password: calysta123
+
+================================================================================
+PROJECT STRUCTURE REFERENCE
+================================================================================
+
+C:\xampp\htdocs\ci4adminnice\
+│
+├── app\
+│   ├── Controllers\
+│   │   ├── AuthController.php      (Login/Logout logic)
+│   │   └── Home.php                (Dashboard pages)
+│   │
+│   ├── Config\
+│   │   ├── Database.php            (Database configuration)
+│   │   ├── Routes.php              (URL routes and filters)
+│   │   └── Filters.php             (Filter registration)
+│   │
+│   ├── Filters\
+│   │   └── Auth.php                (Authentication filter)
+│   │
+│   └── Views\
+│       ├── layouts\
+│       │   ├── main.php            (Main dashboard layout)
+│       │   └── layout_clear.php     (Login page layout)
+│       │
+│       ├── partials\
+│       │   ├── header.php           (Top navigation)
+│       │   ├── sidebar.php          (Left menu)
+│       │   └── footer.php           (Page footer)
+│       │
+│       ├── v_login.php              (Login form)
+│       └── v_profile.php            (Profile page)
+│
+├── public\
+│   ├── index.php                    (Application entry point)
+│   └── assets\                      (CSS, JavaScript, images)
+│
+├── writable\                        (Must be writable by Apache)
+│   ├── cache\
+│   ├── logs\
+│   └── session\
+│
+├── vendor\                          (Composer packages)
+│
+├── .env                             (Environment configuration)
+├── composer.json                    (PHP dependencies)
+└── spark                            (CodeIgniter CLI tool)
+
+================================================================================
+KEY FILES EXPLANATION
+================================================================================
+
+.env File
+- Configuration file for environment-specific settings
+- Database credentials stored here
+- Base URL for application set here
+- Keep this file secure and not in version control
+
+AuthController.php
+- Handles user login and logout
+- Validates credentials against static array or database
+- Sets session variables on successful login
+- Redirects to login on logout
+
+Auth.php Filter
+- Checks if user is logged in before allowing access
+- Applied to protected routes
+- Redirects to login if user not authenticated
+
+Routes.php
+- Maps URLs to controller methods
+- Auth filter applied to protected routes
+- Login routes (GET/POST) not protected
+- Logout route redirects after destroying session
+
+Database.php
+- MySQL connection settings
+- Credentials: username=root, password=(empty for XAMPP)
+- Database name: codeigniter4
+- Driver: MySQLi
+
+================================================================================
+MAINTENANCE NOTES
+================================================================================
+
+Regular Tasks:
+
+Weekly:
+- Check log files in writable/logs/
+- Review browser cache if issues occur
+- Backup database using phpMyAdmin
+
+Monthly:
+- Update Composer dependencies: composer update
+- Check for security updates in CodeIgniter
+- Review session files for cleanup
+
+Production (Before Deployment):
+- Set CI_ENVIRONMENT = production
+- Disable debug toolbar
+- Set app.baseURL to production domain
+- Implement proper error handling
+- Set up HTTPS/SSL certificate
+- Configure proper file permissions (644 files, 755 directories)
+- Implement rate limiting on login endpoint
+- Use strong database passwords
+- Regular backups of database
+
+================================================================================
+ADDITIONAL RESOURCES
+================================================================================
+
+CodeIgniter 4 Documentation: https://codeigniter.com/user_guide/
+PHP Documentation: https://www.php.net/docs.php
+Bootstrap 5 Documentation: https://getbootstrap.com/docs/5.2/
+MySQL Documentation: https://dev.mysql.com/doc/
+XAMPP Documentation: https://www.apachefriends.org/
+
+================================================================================
+SUPPORT & CONTACT
+================================================================================
+
+For issues with:
+
+CodeIgniter 4: Visit https://forum.codeigniter.com/
+PHP/MySQL: Check php.net and mysql.com documentation
+XAMPP: See https://www.apachefriends.org/ support section
+This Project: Review README.md in project root
+
+================================================================================
+END OF DOCUMENTATION
+================================================================================
+
+Version: 1.0
+Date: April 2026
+Framework: CodeIgniter 4.7
+PHP Version: 8.2+
+Bootstrap: 5.2.3
+Database: MySQL 8.0+
+
+This documentation is provided as-is for setup and maintenance purposes.
