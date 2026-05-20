@@ -2,28 +2,36 @@
 
 namespace App\Controllers;
 
+use App\Models\UserModel; 
+
 class AuthController extends BaseController
 {
+    protected $userModel;
+
     public function __construct()
     {
         helper('form');
+        $this->userModel = new UserModel();
     }
 
     public function login()
     {
         if ($this->request->getPost()) {
+            $rules = [
+            'username' => 'required|min_length[6]',
+            'password' => 'required|min_length[7]|numeric',
+        ];
+
+        if ($this->validate($rules)) {
+	//code pengecekan data user
             $username = $this->request->getVar('username');
             $password = $this->request->getVar('password');
 
             // Static user data - Calysta (password: calysta123)
-            $dataUser = [
-                'username' => 'calysta',
-                'password' => '43b8c1a3de240be68558bd4709bc54d9', // MD5: calysta123
-                'role' => 'admin'
-            ];
+            $dataUser = $this->userModel ->where(['username' => $username])->first();
 
-            if ($username == $dataUser['username']) {
-                if (md5($password) == $dataUser['password']) {
+            if ($dataUser) {
+	            if (password_verify($password, $dataUser['password'])) {
                     // Login successful - set session
                     session()->set([
                         'username' => $dataUser['username'],
@@ -40,6 +48,10 @@ class AuthController extends BaseController
             } else {
                 // Username not found
                 session()->setFlashdata('failed', 'Username Tidak Ditemukan');
+                return redirect()->back();
+            }
+            } else {
+                session()->setFlashdata('failed', $this->validator->listErrors());
                 return redirect()->back();
             }
         } else {

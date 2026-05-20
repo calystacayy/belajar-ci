@@ -14,17 +14,27 @@ $this->section('content');
 </div><!-- End Page Title -->
 
 <section class="section">
-  <div class="row">
-    <div class="col-lg-8">
-      <div class="card">
-        <div class="card-body">
-          <h5 class="card-title">Welcome to NiceAdmin</h5>
-          <p>This is your home page. Customize it with your content.</p>
-          <p>Use <code>$this->extend('layouts/main');</code> to extend the layout in your views.</p>
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="card">
+                <div class="row">
+                    <?php foreach ($products as $key => $item) : ?>
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-body">
+                                    <img src="<?= base_url() . "img/" . $item['foto'] ?>" alt="..." width="50%">
+                                    <h5 class="card-title">
+                                        <?= $item['nama'] ?><br>
+                                        <?= $item['harga'] ?>
+                                    </h5>
+                                </div>
+                            </div>
+                        </div>
+                    <?php endforeach ?>
+                </div>
+            </div>
         </div>
-      </div>
     </div>
-  </div>
 </section>
 
 <?php $this->endSection(); ?>
