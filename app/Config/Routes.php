@@ -30,11 +30,16 @@ $routes->get('/forms/layouts', 'Home::formLayouts', ['filter' => 'auth']);
 $routes->get('/profile', 'Home::profile', ['filter' => 'auth']);
 $routes->get('/faq', 'Home::faq', ['filter' => 'auth']);
 $routes->get('/contact', 'Home::contact', ['filter' => 'auth']);
-// $routes->get('/login', 'Home::login'); // Moved to AuthController
 $routes->get('/register', 'Home::register', ['filter' => 'auth']);
 $routes->get('/error-404', 'Home::error404', ['filter' => 'auth']);
 $routes->get('/blank', 'Home::blank', ['filter' => 'auth']);
 
-// Custom Pages
-$routes->get('/produk', 'Home::produk', ['filter' => 'auth']);
-$routes->get('/keranjang', 'Home::keranjang', ['filter' => 'auth']);
+// ======= Modul Produk (Menggunakan Grouping Sesuai Tutorial Baru) =======
+$routes->group('produk', ['filter' => 'auth'], function ($routes) {
+    $routes->get('', 'ProdukController::index');
+    $routes->post('', 'ProdukController::create');
+    $routes->post('edit/(:any)', 'ProdukController::edit/$1');
+    $routes->get('delete/(:any)', 'ProdukController::delete/$1');
+});
+
+$routes->get('/keranjang', 'TransaksiController::index', ['filter' => 'auth']);
