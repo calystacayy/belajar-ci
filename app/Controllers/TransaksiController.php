@@ -249,10 +249,12 @@ class TransaksiController extends BaseController
         foreach ($this->cart->contents() as $item) {
             $db->table('transaction_detail')->insert([
                 'transaction_id' => $transaction_id,
-                'nama_produk'    => $item['name'],
-                'harga'          => $item['price'],
+                'product_id'     => $item['id'],
                 'jumlah'         => $item['qty'],
-                'subtotal'       => $item['subtotal'],
+                'subtotal_harga' => $item['subtotal'],
+                'diskon'         => 0, // opsional, mengikuti field database
+                'created_at'     => date('Y-m-d H:i:s'),
+                'updated_at'     => date('Y-m-d H:i:s'),
             ]);
         }
 
