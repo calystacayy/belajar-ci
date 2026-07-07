@@ -52,3 +52,11 @@ $routes->group('keranjang', ['filter' => 'auth'], function ($routes) {
 });
 
 $routes->get('/keranjang', 'TransaksiController::index', ['filter' => 'auth']);
+
+// ======= Modul Checkout (UAS PWL 4406) =======
+$routes->group('checkout', ['filter' => 'auth'], function ($routes) {
+    $routes->get('', 'TransaksiController::checkout');
+    $routes->post('', 'TransaksiController::process_checkout');
+    $routes->post('hitung-kupon', 'TransaksiController::hitung_kupon');
+    $routes->get('success', 'TransaksiController::checkout_success');
+});

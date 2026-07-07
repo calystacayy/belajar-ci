@@ -12,17 +12,20 @@ class Home extends BaseController
         helper(['number', 'form']);
         $this->productModel = new ProductModel();
     }
+
     public function index(): string
-{
-    $products = $this->productModel->findAll();
+    {
+        $products = $this->productModel->findAll();
+        $cart     = service('cart');
 
-    $data = [
-        'title'    => 'Dashboard - NiceAdmin',
-        'products' => $products
-    ];
+        $data = [
+            'title'       => 'Dashboard - NiceAdmin',
+            'products'    => $products,
+            'cart_count'  => $cart->totalItems(),
+        ];
 
-    return view('v_home', $data);
-}
+        return view('v_home', $data);
+    }
 
     // Tables
     public function tableData(): string

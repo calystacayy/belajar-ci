@@ -14,6 +14,7 @@ class ProdukController extends BaseController
 
     function __construct()
     {
+        helper(['form', 'number']);
         $this->productModel = new ProductModel();
     }
 

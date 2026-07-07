@@ -1,0 +1,354 @@
+DEBUG - 2026-07-07 10:39:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:39:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:39:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:39:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+WARNING - 2026-07-07 10:45:11 --> [DEPRECATED] Since fakerphp/faker 1.14: Accessing property "userName" is deprecated, use "userName()" instead. in VENDORPATH/symfony/deprecation-contracts/function.php on line 25.
+ 1 VENDORPATH/symfony/deprecation-contracts/function.php(25): trigger_error('Since fakerphp/faker 1.14: Accessing property "userName" is deprecated, use "userName()" instead.', 16384)
+ 2 VENDORPATH/fakerphp/faker/src/Faker/Generator.php(962): trigger_deprecation('fakerphp/faker', '1.14', 'Accessing property "%s" is deprecated, use "%s()" instead.', 'userName', 'userName')
+ 3 APPPATH/Database/Seeds/UserSeeder.php(36): Faker\Generator->__get('userName')
+ 4 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\UserSeeder->run()
+ 5 APPPATH/Database/Seeds/DatabaseSeeder.php(12): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\UserSeeder')
+ 6 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\DatabaseSeeder->run()
+ 7 SYSTEMPATH/Commands/Database/Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\DatabaseSeeder')
+ 8 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\Seed->run([])
+ 9 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:seed', [...])
+10 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+11 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+12 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+WARNING - 2026-07-07 10:45:11 --> [DEPRECATED] Since fakerphp/faker 1.14: Accessing property "email" is deprecated, use "email()" instead. in VENDORPATH/symfony/deprecation-contracts/function.php on line 25.
+ 1 VENDORPATH/symfony/deprecation-contracts/function.php(25): trigger_error('Since fakerphp/faker 1.14: Accessing property "email" is deprecated, use "email()" instead.', 16384)
+ 2 VENDORPATH/fakerphp/faker/src/Faker/Generator.php(962): trigger_deprecation('fakerphp/faker', '1.14', 'Accessing property "%s" is deprecated, use "%s()" instead.', 'email', 'email')
+ 3 APPPATH/Database/Seeds/UserSeeder.php(37): Faker\Generator->__get('email')
+ 4 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\UserSeeder->run()
+ 5 APPPATH/Database/Seeds/DatabaseSeeder.php(12): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\UserSeeder')
+ 6 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\DatabaseSeeder->run()
+ 7 SYSTEMPATH/Commands/Database/Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\DatabaseSeeder')
+ 8 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\Seed->run([])
+ 9 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:seed', [...])
+10 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+11 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+12 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+WARNING - 2026-07-07 10:45:12 --> [DEPRECATED] Since fakerphp/faker 1.14: Accessing property "userName" is deprecated, use "userName()" instead. in VENDORPATH/symfony/deprecation-contracts/function.php on line 25.
+ 1 VENDORPATH/symfony/deprecation-contracts/function.php(25): trigger_error('Since fakerphp/faker 1.14: Accessing property "userName" is deprecated, use "userName()" instead.', 16384)
+ 2 VENDORPATH/fakerphp/faker/src/Faker/Generator.php(962): trigger_deprecation('fakerphp/faker', '1.14', 'Accessing property "%s" is deprecated, use "%s()" instead.', 'userName', 'userName')
+ 3 APPPATH/Database/Seeds/UserSeeder.php(36): Faker\Generator->__get('userName')
+ 4 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\UserSeeder->run()
+ 5 APPPATH/Database/Seeds/DatabaseSeeder.php(12): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\UserSeeder')
+ 6 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\DatabaseSeeder->run()
+ 7 SYSTEMPATH/Commands/Database/Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\DatabaseSeeder')
+ 8 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\Seed->run([])
+ 9 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:seed', [...])
+10 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+11 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+12 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+WARNING - 2026-07-07 10:45:12 --> [DEPRECATED] Since fakerphp/faker 1.14: Accessing property "email" is deprecated, use "email()" instead. in VENDORPATH/symfony/deprecation-contracts/function.php on line 25.
+ 1 VENDORPATH/symfony/deprecation-contracts/function.php(25): trigger_error('Since fakerphp/faker 1.14: Accessing property "email" is deprecated, use "email()" instead.', 16384)
+ 2 VENDORPATH/fakerphp/faker/src/Faker/Generator.php(962): trigger_deprecation('fakerphp/faker', '1.14', 'Accessing property "%s" is deprecated, use "%s()" instead.', 'email', 'email')
+ 3 APPPATH/Database/Seeds/UserSeeder.php(37): Faker\Generator->__get('email')
+ 4 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\UserSeeder->run()
+ 5 APPPATH/Database/Seeds/DatabaseSeeder.php(12): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\UserSeeder')
+ 6 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\DatabaseSeeder->run()
+ 7 SYSTEMPATH/Commands/Database/Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\DatabaseSeeder')
+ 8 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\Seed->run([])
+ 9 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:seed', [...])
+10 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+11 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+12 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+WARNING - 2026-07-07 10:45:12 --> [DEPRECATED] Since fakerphp/faker 1.14: Accessing property "userName" is deprecated, use "userName()" instead. in VENDORPATH/symfony/deprecation-contracts/function.php on line 25.
+ 1 VENDORPATH/symfony/deprecation-contracts/function.php(25): trigger_error('Since fakerphp/faker 1.14: Accessing property "userName" is deprecated, use "userName()" instead.', 16384)
+ 2 VENDORPATH/fakerphp/faker/src/Faker/Generator.php(962): trigger_deprecation('fakerphp/faker', '1.14', 'Accessing property "%s" is deprecated, use "%s()" instead.', 'userName', 'userName')
+ 3 APPPATH/Database/Seeds/UserSeeder.php(36): Faker\Generator->__get('userName')
+ 4 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\UserSeeder->run()
+ 5 APPPATH/Database/Seeds/DatabaseSeeder.php(12): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\UserSeeder')
+ 6 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\DatabaseSeeder->run()
+ 7 SYSTEMPATH/Commands/Database/Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\DatabaseSeeder')
+ 8 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\Seed->run([])
+ 9 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:seed', [...])
+10 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+11 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+12 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+WARNING - 2026-07-07 10:45:12 --> [DEPRECATED] Since fakerphp/faker 1.14: Accessing property "email" is deprecated, use "email()" instead. in VENDORPATH/symfony/deprecation-contracts/function.php on line 25.
+ 1 VENDORPATH/symfony/deprecation-contracts/function.php(25): trigger_error('Since fakerphp/faker 1.14: Accessing property "email" is deprecated, use "email()" instead.', 16384)
+ 2 VENDORPATH/fakerphp/faker/src/Faker/Generator.php(962): trigger_deprecation('fakerphp/faker', '1.14', 'Accessing property "%s" is deprecated, use "%s()" instead.', 'email', 'email')
+ 3 APPPATH/Database/Seeds/UserSeeder.php(37): Faker\Generator->__get('email')
+ 4 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\UserSeeder->run()
+ 5 APPPATH/Database/Seeds/DatabaseSeeder.php(12): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\UserSeeder')
+ 6 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\DatabaseSeeder->run()
+ 7 SYSTEMPATH/Commands/Database/Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\DatabaseSeeder')
+ 8 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\Seed->run([])
+ 9 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:seed', [...])
+10 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+11 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+12 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+WARNING - 2026-07-07 10:45:13 --> [DEPRECATED] Since fakerphp/faker 1.14: Accessing property "userName" is deprecated, use "userName()" instead. in VENDORPATH/symfony/deprecation-contracts/function.php on line 25.
+ 1 VENDORPATH/symfony/deprecation-contracts/function.php(25): trigger_error('Since fakerphp/faker 1.14: Accessing property "userName" is deprecated, use "userName()" instead.', 16384)
+ 2 VENDORPATH/fakerphp/faker/src/Faker/Generator.php(962): trigger_deprecation('fakerphp/faker', '1.14', 'Accessing property "%s" is deprecated, use "%s()" instead.', 'userName', 'userName')
+ 3 APPPATH/Database/Seeds/UserSeeder.php(36): Faker\Generator->__get('userName')
+ 4 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\UserSeeder->run()
+ 5 APPPATH/Database/Seeds/DatabaseSeeder.php(12): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\UserSeeder')
+ 6 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\DatabaseSeeder->run()
+ 7 SYSTEMPATH/Commands/Database/Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\DatabaseSeeder')
+ 8 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\Seed->run([])
+ 9 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:seed', [...])
+10 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+11 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+12 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+WARNING - 2026-07-07 10:45:13 --> [DEPRECATED] Since fakerphp/faker 1.14: Accessing property "email" is deprecated, use "email()" instead. in VENDORPATH/symfony/deprecation-contracts/function.php on line 25.
+ 1 VENDORPATH/symfony/deprecation-contracts/function.php(25): trigger_error('Since fakerphp/faker 1.14: Accessing property "email" is deprecated, use "email()" instead.', 16384)
+ 2 VENDORPATH/fakerphp/faker/src/Faker/Generator.php(962): trigger_deprecation('fakerphp/faker', '1.14', 'Accessing property "%s" is deprecated, use "%s()" instead.', 'email', 'email')
+ 3 APPPATH/Database/Seeds/UserSeeder.php(37): Faker\Generator->__get('email')
+ 4 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\UserSeeder->run()
+ 5 APPPATH/Database/Seeds/DatabaseSeeder.php(12): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\UserSeeder')
+ 6 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\DatabaseSeeder->run()
+ 7 SYSTEMPATH/Commands/Database/Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\DatabaseSeeder')
+ 8 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\Seed->run([])
+ 9 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:seed', [...])
+10 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+11 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+12 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+WARNING - 2026-07-07 10:45:13 --> [DEPRECATED] Since fakerphp/faker 1.14: Accessing property "userName" is deprecated, use "userName()" instead. in VENDORPATH/symfony/deprecation-contracts/function.php on line 25.
+ 1 VENDORPATH/symfony/deprecation-contracts/function.php(25): trigger_error('Since fakerphp/faker 1.14: Accessing property "userName" is deprecated, use "userName()" instead.', 16384)
+ 2 VENDORPATH/fakerphp/faker/src/Faker/Generator.php(962): trigger_deprecation('fakerphp/faker', '1.14', 'Accessing property "%s" is deprecated, use "%s()" instead.', 'userName', 'userName')
+ 3 APPPATH/Database/Seeds/UserSeeder.php(36): Faker\Generator->__get('userName')
+ 4 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\UserSeeder->run()
+ 5 APPPATH/Database/Seeds/DatabaseSeeder.php(12): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\UserSeeder')
+ 6 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\DatabaseSeeder->run()
+ 7 SYSTEMPATH/Commands/Database/Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\DatabaseSeeder')
+ 8 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\Seed->run([])
+ 9 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:seed', [...])
+10 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+11 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+12 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+WARNING - 2026-07-07 10:45:13 --> [DEPRECATED] Since fakerphp/faker 1.14: Accessing property "email" is deprecated, use "email()" instead. in VENDORPATH/symfony/deprecation-contracts/function.php on line 25.
+ 1 VENDORPATH/symfony/deprecation-contracts/function.php(25): trigger_error('Since fakerphp/faker 1.14: Accessing property "email" is deprecated, use "email()" instead.', 16384)
+ 2 VENDORPATH/fakerphp/faker/src/Faker/Generator.php(962): trigger_deprecation('fakerphp/faker', '1.14', 'Accessing property "%s" is deprecated, use "%s()" instead.', 'email', 'email')
+ 3 APPPATH/Database/Seeds/UserSeeder.php(37): Faker\Generator->__get('email')
+ 4 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\UserSeeder->run()
+ 5 APPPATH/Database/Seeds/DatabaseSeeder.php(12): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\UserSeeder')
+ 6 SYSTEMPATH/Database/Seeder.php(155): App\Database\Seeds\DatabaseSeeder->run()
+ 7 SYSTEMPATH/Commands/Database/Seed.php(79): CodeIgniter\Database\Seeder->call('App\\Database\\Seeds\\DatabaseSeeder')
+ 8 SYSTEMPATH/CLI/Commands.php(74): CodeIgniter\Commands\Database\Seed->run([])
+ 9 SYSTEMPATH/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('db:seed', [...])
+10 SYSTEMPATH/Boot.php(442): CodeIgniter\CLI\Console->run()
+11 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+12 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+DEBUG - 2026-07-07 10:45:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:45:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:45:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 10:45:54 --> Cart Class Initialized
+DEBUG - 2026-07-07 10:45:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:45:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 10:45:58 --> Cart Class Initialized
+DEBUG - 2026-07-07 10:45:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:46:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:49:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-07-07 10:49:04 --> Error: Call to undefined function number_to_currency()
+[Method: GET, Route: produk]
+in APPPATH/Views/produk/index.php on line 67.
+ 1 SYSTEMPATH/View/View.php(240): include()
+ 2 SYSTEMPATH/View/View.php(243): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():237}()
+ 3 SYSTEMPATH/Common.php(1250): CodeIgniter\View\View->render('produk/index', [], true)
+ 4 APPPATH/Controllers/ProdukController.php(22): view('produk/index', [...])
+ 5 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\ProdukController->index()
+ 6 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProdukController))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/pvegananda/Downloads/belajar-ci-main/public/index.php')
+DEBUG - 2026-07-07 10:51:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:51:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:51:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:51:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 10:51:34 --> Cart Class Initialized
+DEBUG - 2026-07-07 10:51:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:51:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 10:51:40 --> Cart Class Initialized
+DEBUG - 2026-07-07 10:51:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:51:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:52:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 10:52:11 --> Cart Class Initialized
+DEBUG - 2026-07-07 10:52:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 10:52:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 10:52:14 --> Cart Class Initialized
+DEBUG - 2026-07-07 10:52:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 10:52:19 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:09:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:09:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:09:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:09:26 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:09:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:09:29 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:09:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:09:32 --> Cart Class Initialized
+CRITICAL - 2026-07-07 11:09:32 --> Error: Call to undefined function App\Controllers\hitung_ppn()
+[Method: GET, Route: checkout]
+in APPPATH/Controllers/TransaksiController.php on line 133.
+ 1 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\TransaksiController->checkout()
+ 2 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/Users/pvegananda/Downloads/belajar-ci-main/public/index.php')
+DEBUG - 2026-07-07 11:09:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:09:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:09:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:09:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:09:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:09:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:09:45 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:10:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:10:01 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:10:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:10:03 --> Cart Class Initialized
+CRITICAL - 2026-07-07 11:10:03 --> Error: Call to undefined function App\Controllers\hitung_ppn()
+[Method: GET, Route: checkout]
+in APPPATH/Controllers/TransaksiController.php on line 133.
+ 1 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\TransaksiController->checkout()
+ 2 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/Users/pvegananda/Downloads/belajar-ci-main/public/index.php')
+DEBUG - 2026-07-07 11:10:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:10:52 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:11:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:11:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:11:06 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:11:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:11:09 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:11:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:11:12 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:11:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:11:37 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:11:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:11:38 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:11:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:11:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:11:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:11:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:11:51 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:11:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:13:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:13:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:13:28 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:13:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:13:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:13:32 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:13:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:14:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:14:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:14:15 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:14:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:14:26 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:14:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:14:31 --> Cart Class Initialized
+CRITICAL - 2026-07-07 11:14:31 --> Error: Call to undefined method CodeIgniterCart\Cart::updateItem()
+[Method: POST, Route: keranjang/edit]
+in APPPATH/Controllers/TransaksiController.php on line 74.
+ 1 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\TransaksiController->cart_edit()
+ 2 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/Users/pvegananda/Downloads/belajar-ci-main/public/index.php')
+DEBUG - 2026-07-07 11:14:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:14:57 --> Cart Class Initialized
+CRITICAL - 2026-07-07 11:14:57 --> Error: Call to undefined method CodeIgniterCart\Cart::updateItem()
+[Method: POST, Route: keranjang/edit]
+in APPPATH/Controllers/TransaksiController.php on line 74.
+ 1 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\TransaksiController->cart_edit()
+ 2 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\TransaksiController))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH/rewrite.php(44): require_once('/Users/pvegananda/Downloads/belajar-ci-main/public/index.php')
+DEBUG - 2026-07-07 11:14:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:14:59 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:15:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:15:01 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:15:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:15:01 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:15:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:15:02 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:15:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:15:06 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:18:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:18:47 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:18:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:18:54 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:18:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:18:57 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:19:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:19:22 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:19:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:19:30 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:19:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:19:30 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:19:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:19:32 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:19:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:19:33 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:19:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:19:35 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:20:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:20:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:20:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:20:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:20:38 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:21:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:21:11 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:21:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:21:26 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:21:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:21:45 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:21:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:21:58 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:23:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:23:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:23:32 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:23:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:24:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:24:45 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:24:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:24:47 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:24:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:24:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:24:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:24:55 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:24:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:24:59 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:25:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:25:00 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:25:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:25:47 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:27:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:27:12 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:33:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:33:20 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:34:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:34:57 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:34:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:34:58 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:35:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:35:00 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:35:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:35:01 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:35:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:35:01 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:35:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:35:05 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:35:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:35:05 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:35:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:35:08 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:35:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:35:08 --> Cart Class Initialized
+DEBUG - 2026-07-07 11:35:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:35:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-07-07 11:35:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2026-07-07 11:35:12 --> Cart Class Initialized
